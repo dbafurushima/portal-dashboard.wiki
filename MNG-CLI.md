@@ -10,7 +10,7 @@ positional arguments:
   COMMAND          O comando está relacionado a um item do sistema,
                         selecione um da listagem a baixo e em seguida
                         escolha uma operação.
-    init           inicializar ferramenta, criar arquivo de configuração e atualizado com as informações necessárias.
+    init           inicializar ferramenta, criando um arquivo de configuração com as informações necessárias.
     configure      reconfigurar, editar configurações da ferramenta.
 
     charts         operações relacionadas aos gráficos e dados do mesmo. [create, put, list]
