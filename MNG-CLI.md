@@ -1,32 +1,10 @@
 ```
-usage: mngcli.py [-h] [-j] [-d] COMMAND ...
+usage: usage: mng [options] <command> <subcommand> [<subcommand> ...] [parameters]
+To see help text, you can run:
 
-MNG CLI é um utilitário linha de comando multiplataforma
-escrito em python, utilizado para auxiliar a aplicação web *portald* para
-trazer uma máxima flexibilidade.
-instruções de instalação em: https://github.com/dbafurushima/portal-dashboard
-
-positional arguments:
-  COMMAND          O comando está relacionado a um item do sistema,
-                        selecione um da listagem a baixo e em seguida
-                        escolha uma operação.
-    init           inicializar ferramenta, criando um arquivo de configuração com as informações necessárias.
-    configure      reconfigurar, editar configurações da ferramenta.
-
-    charts         operações relacionadas aos gráficos e dados do mesmo. [create, put, list]
-
-    note           adicionar anotação.
-    comment        adicionar comentário a anotação.
-
-    env            operações relacionadas aos Ambientes (Envronment). [create, list]
-    host           operações relacionadas aos hosts. [create, update, list]
-    instance       operações relacionadas as Instâncias. [create, list]
-    service        operações relacionadas aos Serviços. [create, list]
-
-optional arguments:
-  -h, --help       show this help message and exit
-  -j, --show-json  exibir json do data_post da requisição para API.
-  -d, --debug      enable debug messages.
+  mng help
+  mng <command> help
+  mng <command> <subcommand> help
 ```
 
 # Comandos
