@@ -101,6 +101,22 @@ irá produzir o seguinte arquivo de configuração ``~/.config/mng.ini``::
     address_api = 10.0.1.100
     port_api = 8080
 
+#### list
+
+Liste os dados de configuração MNG CLI. Este comando mostrará os dados de configuração atuais. Para cada item de configuração, ele mostrará o valor, onde o valor de configuração foi recuperado e o nome da variável de configuração.
+
+Para mostrar seus valores de configuração atuais::
+```
+  $ mng configure list
+        Name                    Value             Type    Location
+        ----                    -----             ----    --------
+ address_api               10.0.0.100              str    ~/.config/mng.ini
+    port_api                     8080              int    ~/.config/mng.ini
+username_api                      api              str    ~/.config/mng.ini
+password_api     ****************ABCD              str    ~/.config/mng.ini
+  base64auth     ****************ABCD              str    ~/.config/mng.ini
+```
+
 ## charts
 
 Este comando é responsável por operações relacionadas aos gráficos para os clientes. Nele você pode criar um gráfico customizado para um cliente e atualiza-lo com dados diretamente pelo CLI ou automatizar a alimentação de dados com scripts.
