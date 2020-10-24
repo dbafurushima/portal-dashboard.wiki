@@ -28,19 +28,53 @@ optional arguments:
   -j, --show-json  exibir json do data_post da requisição para API.
   -d, --debug      enable debug messages.
 ```
+
 # Comandos
-
-## init
-
-Inicialia a ferramenta, criar arquivo de configuração no *home* do usuário que está sendo executado, no caminho ``~/.config/mng/mng.yml`` e pede ao usuário que insira as informações necessárias:
-  * endereço da API
-  * porta que a API está em execução
-  * usuário para acesso a API
-  * senha do usuário
 
 ## configure
 
-Reconfigura editando as credenciais e informações do arquivo de configuração da ferramenta. São as mesmas enumerado no sub comando ``init``.
+Configure as opções do MNG CLI. Ao chamar esse comando diretamente
+será pedido para que informe as informações necessárias para que
+a ferramenta funcione corretamente. Caso já tenha configurado os
+valores anteriores serão usado como default. Ex: ``User Api [None]``
+é exibido na primeira interação, se for preencido com *api* quando
+o comando for invocado novamente irá aparecer ``User Api [api]``.
+
+Nota: Todas as informações de configuração serão escritas no arquivo:
+(``~/.aws/mng.ini``).
+
+### Variáveis de configuração
+
+As seguintes variáveis de configuração são compatíveis com o arquivo de configuração:
+
+* **address_api** - Endereço IPv4 ou nome de domínio do servidor da API.
+* **port_api** - Porta em que a API está utilizando.
+* **user_api** - Usuário para acessar a API da página web.
+* **passwd_api** - Senha do usuário para login na API.
+* **base64auth** - string em base64 para basic authetication. Apenas leitura, será gerado
+automaticamente ao preencher usuário e senha da API.
+
+### Available Commands
+
+  * list
+
+  * set
+
+To create a new configuration::
+
+    $ mng configure
+    IP API [None]: localhost
+    Port API [None]: 8080
+    Username API [None]: user_api
+    Password API [None]: ********
+
+To update just the region name::
+
+    $ mng configure
+    IP API [localhost]: 192.168.1.2
+    Port API [8080]: 8080
+    Username API [user_api]: api
+    Passwd API [****]: ********
 
 ## charts
 
