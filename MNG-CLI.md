@@ -76,6 +76,31 @@ To update just the region name::
     Username API [user_api]: api
     Passwd API [****]: ********
 
+#### set
+
+Defina um valor de configuração do arquivo de configuração.
+
+O comando ``mng configure set`` pode ser usado para definir uma única configuração
+valor no arquivo de configuração do MNG.
+
+Para definir um único valor, forneça o nome da configuração seguido pelo
+valor de configuração.
+
+Se o arquivo de configuração não existir, um será criado automaticamente. Se o
+valor de configuração já existe no arquivo de configuração, ele será atualizado com o
+novo valor de configuração.
+
+Dado um arquivo de configuração vazio, os seguintes comandos::
+
+    $ mng configure set address_api 10.0.1.100
+    $ aws configure set port_api 8080
+
+irá produzir o seguinte arquivo de configuração ``~/.config/mng.ini``::
+
+    [default]
+    address_api = 10.0.1.100
+    port_api = 8080
+
 ## charts
 
 Este comando é responsável por operações relacionadas aos gráficos para os clientes. Nele você pode criar um gráfico customizado para um cliente e atualiza-lo com dados diretamente pelo CLI ou automatizar a alimentação de dados com scripts.
