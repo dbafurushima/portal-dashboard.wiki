@@ -1,1 +1,1 @@
-Autor:: paulojrbeserra@gmail.com
+Autor:: [Paulo Roberto](https://github.com/py-paulo)
