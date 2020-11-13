@@ -8,7 +8,7 @@ Ao final da instalação da ferramenta com o script *sh* será gerado um alias c
 Se você executar o script de instalação `mng-install.sh` e a ferramenta já estiver instalada o script apenas atualizara o repositório caso haja uma nova release. Ao adicionar o *alias* você pode chamar o script de qualquer path com o nome `mngcli`
 ```bash
 bash <(curl -Ss \
-https://raw.githubusercontent.com/dbafurushima/portal-dashboard/master/scripts/mng-install.sh)
+https://raw.githubusercontent.com/dbafurushima/portal-dashboard/master/kickstart.sh)
 ```
 
 > para facilitar a instalação e atualização é clonado o repositório todo, não apenas a pasta de scripts
@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/dbafurushima/portal-dashboard/master/scripts/m
 
 ### Informações adicionais
 
-#### `mng-install.sh`
+#### `kickstart.sh`
 
 Script em shell para instalação da ferramenta `mng` em abientes Linux.
 
