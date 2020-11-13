@@ -5,4 +5,4 @@
   * [Installation](https://github.com/dbafurushima/portal-dashboard/wiki/MNG-Install)
   * [Usage]()
     * [basic usage](https://github.com/dbafurushima/portal-dashboard/wiki/mng-basic-usage)
-  * [Development]()
+  * [Development](https://github.com/dbafurushima/portal-dashboard/wiki/mng-development)
