@@ -12,7 +12,7 @@ A ferrementa ``mng`` está organizada no seguinte esquema:
   filename.py    <- Arquivos base
 ```
 
-A pasta ``examples`` contém uma pasta com nome do comando que ela irá documentar, pode conter subpastas com o nome dos subcomandos, os nomes default são [``_description.rst``, ``_examples.rst``, ``_synopsis``] que é bastante intuitivo para seu propósito.
+A pasta ``examples`` contém uma pasta com nome do comando que ela irá documentar, pode conter subpastas com o nome dos subcomandos, os nomes default são [``_description.rst``, ``_examples.rst``, ``_synopsis.rst``] que é bastante intuitivo para seu propósito.
 
 Sempre que um novo tipo de erro for identificado você deve "documenta-lo" no *struct* ``Erros`` com um nome, código e descrição. Ex:
 ```
