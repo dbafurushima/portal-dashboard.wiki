@@ -6,3 +6,5 @@
   * [Usage]()
     * [basic usage](https://github.com/dbafurushima/portal-dashboard/wiki/mng-basic-usage)
   * [Development](https://github.com/dbafurushima/portal-dashboard/wiki/mng-development)
+* [UTILITY]()
+  * [Usage]()
