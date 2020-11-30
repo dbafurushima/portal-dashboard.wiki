@@ -19,6 +19,12 @@ docker-compose build
 docker-compose up # utilize o parâmetro -d caso queira executa-lo em background
 ```
 
+Para criar um usuário super admin na primeira vez que subir a aplicação você deve executar o comando na máquina que está executando:
+```
+docker exec -it CONTAINER python3 manage.py createsuperuser
+```
+*CONTAINER* pode ser o ID ou nome do container 
+
 ## INFORMAÇÕES SOBRE CONTAINERS
 
 * **ports**
