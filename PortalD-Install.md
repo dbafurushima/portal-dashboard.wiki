@@ -10,6 +10,12 @@ Deverá ser copiado os arquivos com variáveis de ambiente nos caminhos a partir
 * ``./portald/.env``
 *``./portald/config/my.cnf``
 
+```
+cp .env.example .env && \
+cp portald/.env.example portald/.env && \
+cp portald/config/my.cnf.example portald/config/my.cnf
+```
+
 Você pode gera-los copiando os arquivos templates ``.env.example``.
 
 Para criar os contêineres você pode executar o comando:
